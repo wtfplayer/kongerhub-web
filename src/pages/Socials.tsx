@@ -8,17 +8,17 @@ const Socials = () => {
     {
       name: "Discord",
       url: "https://discord.gg/ARVgx494Wk",
-      description: "Join our Discord community",
+      description: "Join our Discord community.",
     },
     {
       name: "Owner",
       url: "https://discord.com/users/938124385817092096",
-      description: "Contact the owner",
+      description: "The owners discord profile.",
     },
     {
       name: "GitHub",
       url: "https://github.com/wtfplayer",
-      description: "Check out our GitHub",
+      description: "Check out our GitHub.",
     },
   ];
 
