@@ -65,9 +65,9 @@ const StarField = () => {
           star.y,
           star.radius * 3
         );
-        gradient.addColorStop(0, `rgba(0, 255, 255, ${star.alpha})`);
-        gradient.addColorStop(0.5, `rgba(138, 43, 226, ${star.alpha * 0.5})`);
-        gradient.addColorStop(1, "rgba(0, 255, 255, 0)");
+        gradient.addColorStop(0, `rgba(255, 255, 255, ${star.alpha})`);
+        gradient.addColorStop(0.5, `rgba(200, 200, 200, ${star.alpha * 0.5})`);
+        gradient.addColorStop(1, "rgba(255, 255, 255, 0)");
 
         ctx.fillStyle = gradient;
         ctx.beginPath();

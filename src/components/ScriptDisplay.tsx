@@ -21,15 +21,15 @@ const ScriptDisplay = () => {
   return (
     <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4">
       <div className="mb-8 animate-float">
-        <h1 className="text-6xl md:text-8xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-primary animate-glow">
+        <h1 className="text-6xl md:text-8xl font-bold text-foreground animate-glow">
           KongerHub
         </h1>
       </div>
 
       <div className="w-full max-w-2xl space-y-6">
         <div className="relative group">
-          <div className="absolute -inset-1 bg-gradient-to-r from-primary via-secondary to-primary rounded-xl opacity-75 blur-lg group-hover:opacity-100 transition duration-500 animate-glow"></div>
-          <div className="relative bg-card rounded-xl border border-primary/30 p-6 backdrop-blur-sm">
+          <div className="absolute -inset-1 bg-white/20 rounded-xl opacity-50 blur-lg group-hover:opacity-75 transition duration-500 animate-glow"></div>
+          <div className="relative bg-card rounded-xl border border-white/30 p-6 backdrop-blur-sm">
             <div className="font-mono text-sm md:text-base text-foreground break-all select-all">
               {scriptCode}
             </div>
@@ -38,7 +38,7 @@ const ScriptDisplay = () => {
 
         <Button
           onClick={handleCopy}
-          className="w-full h-14 text-lg font-semibold bg-primary hover:bg-primary/90 text-primary-foreground shadow-lg shadow-primary/50 hover:shadow-primary/70 transition-all duration-300"
+          className="w-full h-14 text-lg font-semibold bg-primary hover:bg-white/90 text-primary-foreground shadow-lg shadow-white/20 hover:shadow-white/30 transition-all duration-300"
         >
           {copied ? (
             <>
