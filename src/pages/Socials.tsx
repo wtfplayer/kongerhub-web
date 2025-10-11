@@ -7,8 +7,13 @@ const Socials = () => {
   const socials = [
     {
       name: "Discord",
-      url: "https://discord.com/users/938124385817092096",
+      url: "https://discord.gg/ARVgx494Wk",
       description: "Join our Discord community",
+    },
+    {
+      name: "Owner",
+      url: "https://discord.com/users/938124385817092096",
+      description: "Contact the owner",
     },
     {
       name: "GitHub",
