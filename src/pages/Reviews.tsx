@@ -36,8 +36,8 @@ const Reviews = () => {
         <div className="w-full max-w-2xl space-y-6">
           {reviews.map((review, index) => (
             <div key={index} className="relative group">
-              <div className="absolute -inset-1 bg-white/20 rounded-xl opacity-50 blur-lg group-hover:opacity-75 transition duration-500"></div>
-              <div className="relative bg-card rounded-xl border border-white/30 p-6 backdrop-blur-sm">
+              <div className="absolute -inset-0.5 bg-white/10 rounded-xl opacity-0 group-hover:opacity-100 blur transition duration-500"></div>
+              <div className="relative bg-card/80 rounded-xl border border-white/20 p-6 backdrop-blur-md shadow-xl transition-transform duration-300 group-hover:scale-[1.01]">
                 <div className="flex items-center justify-between mb-3">
                   <h3 className="text-xl font-bold text-foreground">
                     {review.author}

@@ -8,6 +8,7 @@ const Navigation = () => {
 
   const links = [
     { name: "Home", path: "/" },
+    { name: "Services", path: "/services" },
     { name: "Socials", path: "/socials" },
     { name: "Reviews", path: "/reviews" },
   ];
@@ -16,7 +17,7 @@ const Navigation = () => {
     <>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed top-6 left-6 z-50 p-2 rounded-lg bg-card border border-white/30 hover:bg-white/10 transition-colors"
+        className="fixed top-6 left-6 z-50 p-3 rounded-xl bg-card/80 border border-white/20 hover:bg-card hover:border-white/40 transition-all duration-300 backdrop-blur-md shadow-lg"
         aria-label="Toggle menu"
       >
         {isOpen ? (
@@ -36,20 +37,23 @@ const Navigation = () => {
 
       {/* Menu */}
       <div
-        className={`fixed top-0 left-0 h-full w-64 bg-card border-r border-white/30 z-40 transform transition-transform duration-300 ${
+        className={`fixed top-0 left-0 h-full w-72 bg-card/95 border-r border-white/20 z-40 transform transition-transform duration-300 backdrop-blur-xl shadow-2xl ${
           isOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
-        <div className="flex flex-col pt-20 px-6 space-y-2">
+        <div className="flex flex-col pt-24 px-8 space-y-3">
+          <div className="mb-4">
+            <h2 className="text-2xl font-bold text-foreground">Menu</h2>
+          </div>
           {links.map((link) => (
             <Link
               key={link.path}
               to={link.path}
               onClick={() => setIsOpen(false)}
-              className={`px-4 py-3 rounded-lg text-lg font-medium transition-colors ${
+              className={`px-5 py-3.5 rounded-xl text-base font-medium transition-all duration-300 ${
                 location.pathname === link.path
-                  ? "bg-primary text-primary-foreground"
-                  : "text-foreground hover:bg-white/10"
+                  ? "bg-primary text-primary-foreground shadow-lg"
+                  : "text-foreground hover:bg-white/10 hover:translate-x-1"
               }`}
             >
               {link.name}
