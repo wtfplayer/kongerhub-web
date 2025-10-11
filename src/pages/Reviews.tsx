@@ -1,0 +1,64 @@
+import StarField from "@/components/StarField";
+import Navigation from "@/components/Navigation";
+import { Star } from "lucide-react";
+
+const Reviews = () => {
+  const reviews = [
+    {
+      author: "shiey",
+      content: "this script is very good got me an 122 streak in mvsd",
+      rating: 5,
+    },
+    {
+      author: "avlover",
+      content: "fire script",
+      rating: 5,
+    },
+    {
+      author: "dingo",
+      content: "this script is very useful",
+      rating: 5,
+    },
+  ];
+
+  return (
+    <div className="relative w-full min-h-screen overflow-hidden bg-background">
+      <StarField />
+      <Navigation />
+      
+      <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4 py-20">
+        <div className="mb-12 animate-float">
+          <h1 className="text-5xl md:text-7xl font-bold text-foreground animate-glow">
+            Reviews
+          </h1>
+        </div>
+
+        <div className="w-full max-w-2xl space-y-6">
+          {reviews.map((review, index) => (
+            <div key={index} className="relative group">
+              <div className="absolute -inset-1 bg-white/20 rounded-xl opacity-50 blur-lg group-hover:opacity-75 transition duration-500"></div>
+              <div className="relative bg-card rounded-xl border border-white/30 p-6 backdrop-blur-sm">
+                <div className="flex items-center justify-between mb-3">
+                  <h3 className="text-xl font-bold text-foreground">
+                    {review.author}
+                  </h3>
+                  <div className="flex gap-1">
+                    {Array.from({ length: review.rating }).map((_, i) => (
+                      <Star
+                        key={i}
+                        className="h-5 w-5 fill-primary text-primary"
+                      />
+                    ))}
+                  </div>
+                </div>
+                <p className="text-foreground/90 italic">"{review.content}"</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Reviews;
