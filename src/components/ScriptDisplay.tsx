@@ -21,7 +21,7 @@ const ScriptDisplay = () => {
   return (
     <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4">
       <div className="mb-8">
-        <h1 className="text-6xl md:text-8xl font-orbitron font-black text-foreground tracking-wider">
+        <h1 className="text-6xl md:text-8xl font-poppins font-normal text-foreground tracking-wider">
           KongerHub
         </h1>
       </div>
