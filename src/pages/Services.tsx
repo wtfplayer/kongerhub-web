@@ -43,7 +43,7 @@ const Services = () => {
       
       <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4 py-20">
         <div className="mb-16 animate-float">
-          <h1 className="text-5xl md:text-7xl font-bold text-foreground animate-glow text-center">
+          <h1 className="text-5xl md:text-7xl font-display font-black text-foreground animate-glow text-center tracking-wide">
             Our Services
           </h1>
           <p className="text-muted-foreground text-center mt-4 text-lg">

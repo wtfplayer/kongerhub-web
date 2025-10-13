@@ -28,7 +28,7 @@ const Reviews = () => {
       
       <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4 py-20">
         <div className="mb-12 animate-float">
-          <h1 className="text-5xl md:text-7xl font-bold text-foreground animate-glow">
+          <h1 className="text-5xl md:text-7xl font-display font-black text-foreground animate-glow tracking-wide">
             Reviews
           </h1>
         </div>
