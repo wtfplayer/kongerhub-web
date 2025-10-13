@@ -41,37 +41,43 @@ const Services = () => {
       <StarField />
       <Navigation />
       
-      <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4 py-20">
-        <div className="mb-16 animate-float">
-          <h1 className="text-5xl md:text-7xl font-display font-black text-foreground animate-glow text-center tracking-wide">
-            Our Services
-          </h1>
-          <p className="text-muted-foreground text-center mt-4 text-lg">
-            Premium features designed for excellence
-          </p>
-        </div>
-
-        <div className="w-full max-w-6xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {features.map((feature, index) => (
-            <div
-              key={index}
-              className="relative group"
-              style={{ animationDelay: `${index * 0.1}s` }}
-            >
-              <div className="absolute -inset-0.5 bg-white/10 rounded-xl opacity-0 group-hover:opacity-100 blur transition duration-500"></div>
-              <div className="relative bg-card rounded-xl border border-white/20 p-8 backdrop-blur-sm h-full transition-transform duration-300 group-hover:scale-105">
-                <div className="mb-4 p-3 bg-white/5 rounded-lg w-fit">
-                  <feature.icon className="h-8 w-8 text-primary" strokeWidth={1.5} />
-                </div>
-                <h3 className="text-xl font-bold text-foreground mb-3">
-                  {feature.title}
-                </h3>
-                <p className="text-muted-foreground leading-relaxed">
-                  {feature.description}
-                </p>
-              </div>
+      <div className="relative z-10 px-4 py-24">
+        <div className="max-w-7xl mx-auto">
+          {/* Header Section */}
+          <div className="text-center mb-20">
+            <div className="inline-block mb-4">
+              <span className="text-sm font-semibold tracking-widest text-muted-foreground uppercase">What We Offer</span>
             </div>
-          ))}
+            <h1 className="text-5xl md:text-7xl font-display font-bold text-foreground mb-6 tracking-tight">
+              Our Services
+            </h1>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+              Premium features designed for excellence and built to give you the competitive edge
+            </p>
+          </div>
+
+          {/* Features Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {features.map((feature, index) => (
+              <div
+                key={index}
+                className="group relative"
+              >
+                <div className="absolute -inset-1 bg-gradient-to-r from-white/5 to-white/10 rounded-2xl opacity-0 group-hover:opacity-100 blur-xl transition duration-500"></div>
+                <div className="relative bg-card/50 backdrop-blur-xl rounded-2xl border border-white/10 p-8 h-full transition-all duration-300 group-hover:border-white/20 group-hover:shadow-2xl group-hover:-translate-y-1">
+                  <div className="mb-6 p-4 bg-gradient-to-br from-white/10 to-white/5 rounded-xl w-fit group-hover:scale-110 transition-transform duration-300">
+                    <feature.icon className="h-10 w-10 text-foreground" strokeWidth={1.5} />
+                  </div>
+                  <h3 className="text-2xl font-display font-bold text-foreground mb-4 tracking-tight">
+                    {feature.title}
+                  </h3>
+                  <p className="text-muted-foreground leading-relaxed text-base">
+                    {feature.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>

@@ -1,6 +1,6 @@
 import StarField from "@/components/StarField";
 import Navigation from "@/components/Navigation";
-import { Star } from "lucide-react";
+import { Star, Quote } from "lucide-react";
 
 const Reviews = () => {
   const reviews = [
@@ -26,35 +26,57 @@ const Reviews = () => {
       <StarField />
       <Navigation />
       
-      <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4 py-20">
-        <div className="mb-12 animate-float">
-          <h1 className="text-5xl md:text-7xl font-display font-black text-foreground animate-glow tracking-wide">
-            Reviews
-          </h1>
-        </div>
+      <div className="relative z-10 px-4 py-24">
+        <div className="max-w-6xl mx-auto">
+          {/* Header Section */}
+          <div className="text-center mb-20">
+            <div className="inline-block mb-4">
+              <span className="text-sm font-semibold tracking-widest text-muted-foreground uppercase">Testimonials</span>
+            </div>
+            <h1 className="text-5xl md:text-7xl font-display font-bold text-foreground mb-6 tracking-tight">
+              Reviews
+            </h1>
+            <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+              See what our users are saying about KongerHub
+            </p>
+          </div>
 
-        <div className="w-full max-w-2xl space-y-6">
-          {reviews.map((review, index) => (
-            <div key={index} className="relative group">
-              <div className="absolute -inset-0.5 bg-white/10 rounded-xl opacity-0 group-hover:opacity-100 blur transition duration-500"></div>
-              <div className="relative bg-card/80 rounded-xl border border-white/20 p-6 backdrop-blur-md shadow-xl transition-transform duration-300 group-hover:scale-[1.01]">
-                <div className="flex items-center justify-between mb-3">
-                  <h3 className="text-xl font-bold text-foreground">
-                    {review.author}
-                  </h3>
-                  <div className="flex gap-1">
+          {/* Reviews Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {reviews.map((review, index) => (
+              <div key={index} className="group relative">
+                <div className="absolute -inset-1 bg-gradient-to-r from-white/5 to-white/10 rounded-2xl opacity-0 group-hover:opacity-100 blur-xl transition duration-500"></div>
+                <div className="relative bg-card/50 backdrop-blur-xl rounded-2xl border border-white/10 p-8 h-full flex flex-col transition-all duration-300 group-hover:border-white/20 group-hover:shadow-2xl group-hover:-translate-y-1">
+                  {/* Quote Icon */}
+                  <div className="mb-6">
+                    <Quote className="h-8 w-8 text-white/20" />
+                  </div>
+                  
+                  {/* Stars */}
+                  <div className="flex gap-1 mb-4">
                     {Array.from({ length: review.rating }).map((_, i) => (
                       <Star
                         key={i}
-                        className="h-5 w-5 fill-primary text-primary"
+                        className="h-5 w-5 fill-foreground text-foreground"
                       />
                     ))}
                   </div>
+                  
+                  {/* Review Content */}
+                  <p className="text-foreground/90 text-lg mb-6 flex-grow leading-relaxed">
+                    "{review.content}"
+                  </p>
+                  
+                  {/* Author */}
+                  <div className="pt-4 border-t border-white/10">
+                    <p className="font-display font-semibold text-foreground text-lg">
+                      {review.author}
+                    </p>
+                  </div>
                 </div>
-                <p className="text-foreground/90 italic">"{review.content}"</p>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </div>
