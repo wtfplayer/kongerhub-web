@@ -17,6 +17,7 @@ export default {
         'display': ['Space Grotesk', 'sans-serif'],
         'sans': ['Inter', 'system-ui', 'sans-serif'],
         'poppins': ['Poppins', 'sans-serif'],
+        'orbitron': ['Orbitron', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
