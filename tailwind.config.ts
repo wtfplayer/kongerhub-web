@@ -16,6 +16,7 @@ export default {
       fontFamily: {
         'display': ['Space Grotesk', 'sans-serif'],
         'sans': ['Inter', 'system-ui', 'sans-serif'],
+        'poppins': ['Poppins', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
