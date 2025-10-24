@@ -18,6 +18,7 @@ export default {
         'sans': ['Inter', 'system-ui', 'sans-serif'],
         'poppins': ['Poppins', 'sans-serif'],
         'orbitron': ['Orbitron', 'sans-serif'],
+        'outfit': ['Outfit', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
